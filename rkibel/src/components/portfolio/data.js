@@ -14,26 +14,50 @@ export const socialLinks = [
 
 export const experiences = [
   {
-    company: "Google Beam",
+    company: "Google",
     role: "Student Researcher",
+    team: "Google Beam",
     dates: "May → September 2025",
     accent: "cyan",
+    logo: {
+      src: "/logos/google-g.svg",
+      width: 24,
+      height: 24,
+      className: "h-6 w-6",
+      containerClassName: "h-12 w-12",
+    },
     summary:
       "Engineered camera ML tooling for a zero-copy, hardware-accelerated graphics pipeline.",
   },
   {
     company: "ServiceNow",
-    role: "SWE, AI Search",
+    role: "SWE",
+    team: "AI Search",
     dates: "May → September 2024",
     accent: "emerald",
+    logo: {
+      src: "/logos/servicenow.svg",
+      width: 130,
+      height: 19,
+      className: "experience-servicenow-logo h-3.5 w-11",
+      containerClassName: "h-12 w-12",
+    },
     summary:
       "Built multimodal retrieval for text-to-image and image-to-image workflows.",
   },
   {
     company: "ServiceNow",
-    role: "SWE, Developer Productivity",
+    role: "SWE",
+    team: "Developer Productivity",
     dates: "May 2022 → September 2023",
     accent: "violet",
+    logo: {
+      src: "/logos/servicenow.svg",
+      width: 130,
+      height: 19,
+      className: "experience-servicenow-logo h-3.5 w-11",
+      containerClassName: "h-12 w-12",
+    },
     summary:
       "Created and deployed static code scan automation for all engineering orgs.",
   },
