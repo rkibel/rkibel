@@ -7,7 +7,6 @@ export const navItems = [
 ];
 
 export const socialLinks = [
-  { label: "Resume", href: "/resume.pdf" },
   { label: "Email", href: "mailto:ron.kibel1@gmail.com" },
   { label: "GitHub", href: "https://github.com/rkibel" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/rkibel/" },

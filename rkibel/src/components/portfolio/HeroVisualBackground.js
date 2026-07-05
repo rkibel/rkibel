@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-export default function CVVisualBackground() {
+export default function HeroVisualBackground() {
   const canvasRef = useRef(null);
 
   useEffect(() => {

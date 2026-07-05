@@ -9,16 +9,6 @@ function scrollToHash(hash) {
 }
 
 function SocialIcon({ label }) {
-  if (label === "Resume") {
-    return (
-      <svg aria-hidden="true" className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-        <path strokeLinecap="round" strokeLinejoin="round" d="M14 3v4a1 1 0 0 0 1 1h4" />
-        <path strokeLinecap="round" strokeLinejoin="round" d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z" />
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 13h6M9 17h4" />
-      </svg>
-    );
-  }
-
   if (label === "Email") {
     return (
       <svg aria-hidden="true" className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
@@ -136,8 +126,8 @@ export default function NavBar() {
               <a
                 key={link.label}
                 href={link.href}
-                target={link.href.startsWith("http") || link.href.endsWith(".pdf") ? "_blank" : undefined}
-                rel={link.href.startsWith("http") || link.href.endsWith(".pdf") ? "noopener noreferrer" : undefined}
+                target={link.href.startsWith("http") ? "_blank" : undefined}
+                rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
                 aria-label={link.label}
                 title={link.label}
                 className="nav-icon-button grid h-9 w-9 place-items-center rounded-full transition focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 sm:h-10 sm:w-10"

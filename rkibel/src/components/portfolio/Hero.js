@@ -1,8 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import profilePhoto from "../../../public/profile.jpg";
-import CVVisualBackground from "./CVVisualBackground";
+import HeroVisualBackground from "./HeroVisualBackground";
 
 function scrollTo(id) {
   document.querySelector(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -12,7 +11,7 @@ export default function Hero() {
   return (
     <section id="home" className="relative isolate min-h-[100svh] overflow-hidden pt-24">
       <div className="hero-gradient absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(34,211,238,0.18),transparent_32%),radial-gradient(circle_at_76%_16%,rgba(168,85,247,0.18),transparent_28%),linear-gradient(135deg,#020617_0%,#08111f_55%,#020617_100%)]" />
-      <CVVisualBackground />
+      <HeroVisualBackground />
       <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#030712] to-transparent" />
 
       <div className="relative mx-auto grid min-h-[calc(100svh-6rem)] max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
@@ -27,9 +26,6 @@ export default function Hero() {
             <button onClick={() => scrollTo("#projects")} className="rounded-full bg-cyan-300 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-100">
               View Projects
             </button>
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:border-cyan-300/60 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300">
-              Resume
-            </a>
             <button onClick={() => scrollTo("#contact")} className="rounded-full border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:border-emerald-300/60 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300">
               Contact
             </button>
@@ -41,13 +37,13 @@ export default function Hero() {
           <div className="relative overflow-hidden rounded-[1.5rem] border border-white/10 bg-slate-950/60 p-3 shadow-2xl shadow-cyan-950/30 backdrop-blur">
             <div className="relative aspect-[4/5] overflow-hidden rounded-[1rem]">
               <Image
-                src={profilePhoto}
+                src="/profile.jpg"
                 alt="Ron Kibel"
                 fill
                 sizes="(max-width: 640px) 92vw, (max-width: 1024px) 50vw, 34vw"
                 className="object-cover object-top saturate-[0.96]"
                 priority
-                placeholder="blur"
+                unoptimized
                 quality={86}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />

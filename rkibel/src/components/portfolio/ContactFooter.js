@@ -17,7 +17,6 @@ export default function ContactFooter() {
             <p>&copy; 2026 Ron Kibel. All rights reserved.</p>
             <div className="flex flex-wrap gap-x-4 gap-y-2">
               <a href="#home" className="transition hover:text-cyan-200">Back to top</a>
-              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="transition hover:text-cyan-200">Resume</a>
               <a href="mailto:ron.kibel1@gmail.com" className="transition hover:text-cyan-200">Email</a>
               <a href="https://github.com/rkibel" target="_blank" rel="noopener noreferrer" className="transition hover:text-cyan-200">GitHub</a>
               <a href="https://www.linkedin.com/in/rkibel/" target="_blank" rel="noopener noreferrer" className="transition hover:text-cyan-200">LinkedIn</a>

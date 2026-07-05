@@ -34,7 +34,7 @@ src/components/
   EmailPopup.js
   portfolio/
     Hero.js
-    CVVisualBackground.js
+    HeroVisualBackground.js
     About.js
     Experience.js
     Projects.js
@@ -49,7 +49,6 @@ src/components/
 
 Portfolio content is centralized in `src/components/portfolio/data.js`. Static assets live in `public/`, including:
 
-- `resume.pdf`
 - `profile.jpg`
 - `logo.png`
 
@@ -58,4 +57,4 @@ Portfolio content is centralized in `src/components/portfolio/data.js`. Static a
 - Layouts use responsive grids and flexible wrapping for mobile, tablet, laptop, and wide displays.
 - Motion is disabled or minimized when `prefers-reduced-motion` is enabled.
 - Interactive project details use native buttons with `aria-expanded`.
-- External links and resume links include appropriate target and rel attributes.
+- External links include appropriate target and rel attributes.
