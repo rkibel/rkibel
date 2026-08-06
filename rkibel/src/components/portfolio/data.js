@@ -70,10 +70,7 @@ export const projects = [
     summary:
       "A Real-Time Framework for Dynamic, Object-Centered Augmented Reality",
     areas: ["Object-Centered AR", "6DoF Pose", "Vision-Language Models"],
-    impact:
-      "Explores practical interfaces where digital instructions and context stay attached to the physical objects users manipulate.",
     visual: "pointer",
-    href: "/projects/pointer-object-centered-ar.pdf",
     featured: true,
   },
   {
@@ -81,38 +78,27 @@ export const projects = [
     summary:
       "Deep learning pipeline for temporally consistent egocentric indoor scene simplification for retinal prostheses.",
     areas: ["Bionic Vision", "Scene Simplification", "Temporal Consistency"],
-    impact:
-      "Reduces flicker, fragmentation, and visual overload in low-resolution prosthetic vision settings.",
     visual: "bionic",
-    href: "/projects/temporally-aware-bionic-vision.pdf",
   },
   {
     title: "Semantic 3D Reconstruction from Multi-Robot Systems",
     summary:
       "Graph-based multi-robot perception framework for depth prediction and semantic segmentation.",
     areas: ["3D Reconstruction", "Multi-Robot Perception", "Semantic Segmentation"],
-    impact:
-      "Fuses geometric and semantic cues across robot communication graphs for more robust scene understanding.",
     visual: "robots",
-    href: "/projects/semantic-3d-reconstruction-multi-robot.pdf",
   },
   {
     title: "AheadOfItsTime: AOT vs JIT Compilation",
     summary:
       "Benchmark study comparing ahead-of-time and just-in-time compilation strategies across deep learning runtimes.",
     areas: ["Deep Learning Systems", "AOT Compilation", "JIT Compilation"],
-    impact:
-      "Shows that runtime performance is architecture- and batch-size-dependent.",
     visual: "aot",
-    href: "/projects/aot-vs-jit-deep-learning.pdf",
   },
   {
     title: "Mitigating Reward Hacking",
     summary:
       "Examining reward design and mitigation strategies for unintended optimization behavior in reinforcement learning.",
     areas: ["Reinforcement Learning", "Reward Design", "AI Safety"],
-    impact:
-      "Focuses on making learned behavior better aligned with intended task outcomes instead of proxy rewards.",
     visual: "reward",
   },
 ];
