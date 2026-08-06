@@ -4,8 +4,6 @@ import SectionHeader from "./SectionHeader";
 
 export default function Projects() {
   const cardClassName = (project) => `group rounded-2xl border p-4 transition duration-300 sm:p-5 ${
-    project.href ? "hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300" : ""
-  } ${
     project.featured
       ? "border-cyan-300/35 bg-cyan-300/[0.06] shadow-2xl shadow-cyan-950/30 lg:col-span-2"
       : "border-white/10 bg-white/[0.035] hover:border-white/20"
@@ -18,14 +16,7 @@ export default function Projects() {
         {project.featured ? (
           <p className="font-mono text-[0.68rem] uppercase tracking-[0.22em] text-cyan-200">{project.kicker}</p>
         ) : null}
-        <div className="flex items-start justify-between gap-3">
-          <h3 className={project.featured ? "mt-2 text-xl font-semibold tracking-tight text-white sm:text-2xl" : "text-xl font-semibold tracking-tight text-white sm:text-2xl"}>{project.title}</h3>
-          {project.href ? (
-            <span className="mt-1 shrink-0 rounded-full border border-white/10 px-2 py-1 font-mono text-[0.62rem] uppercase tracking-[0.14em] text-slate-400 transition group-hover:border-cyan-300/35 group-hover:text-cyan-100">
-              PDF
-            </span>
-          ) : null}
-        </div>
+        <h3 className={project.featured ? "mt-2 text-xl font-semibold tracking-tight text-white sm:text-2xl" : "text-xl font-semibold tracking-tight text-white sm:text-2xl"}>{project.title}</h3>
         <p className="mt-2 text-sm leading-6 text-slate-300">{project.summary}</p>
         <div className="mt-4 flex flex-wrap gap-1.5">
           {project.areas.map((area) => (
@@ -45,22 +36,9 @@ export default function Projects() {
         <SectionHeader eyebrow="Projects" title="Projects" />
         <div className="grid gap-4 lg:grid-cols-2">
           {projects.map((project) => (
-            project.href ? (
-              <a
-                key={project.title}
-                href={project.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={cardClassName(project)}
-                aria-label={`Open ${project.title} PDF`}
-              >
-                {renderProjectContent(project)}
-              </a>
-            ) : (
-              <article key={project.title} className={cardClassName(project)}>
-                {renderProjectContent(project)}
-              </article>
-            )
+            <article key={project.title} className={cardClassName(project)}>
+              {renderProjectContent(project)}
+            </article>
           ))}
         </div>
       </div>
