@@ -56,12 +56,6 @@ export default function HeroVisualBackground() {
         context.lineTo(cx + x, cy + y);
         context.stroke();
       });
-      context.strokeRect(cx - 142, cy - 88, 292, 182);
-
-      context.strokeStyle = "rgba(167, 139, 250, 0.42)";
-      context.strokeRect(width * 0.12, height * 0.23, width * 0.22, height * 0.17);
-      context.strokeRect(width * 0.2, height * 0.58, width * 0.18, height * 0.13);
-
       points.forEach((point, index) => {
         const t = frame * 0.006 + index;
         const x = ((point.x / 1000) * width + Math.sin(t) * 18) % width;

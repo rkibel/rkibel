@@ -56,7 +56,7 @@ export default function Experience() {
                   <div className="lg:col-span-2">
                     <h3 className="flex h-12 items-center text-lg font-semibold text-white">{group.company}</h3>
                     {group.jobs.length === 1 ? (
-                      <div className="mt-2 grid gap-3 lg:grid-cols-[18rem_1px_minmax(20rem,1fr)] lg:items-center lg:gap-6">
+                      <div className="mt-2 grid gap-3 lg:grid-cols-[20rem_1px_minmax(20rem,1fr)] lg:items-center lg:gap-6">
                         <div>
                           <h4 className="text-base font-semibold text-white">{formatRoleTitle(group.jobs[0])}</h4>
                           <p className="mt-1 font-mono text-[0.68rem] uppercase tracking-[0.14em] text-slate-500">{group.jobs[0].dates}</p>
@@ -72,7 +72,7 @@ export default function Experience() {
                 {group.jobs.length > 1 ? (
                   <div className="mt-3 space-y-5">
                     {group.jobs.map((job) => (
-                      <div key={`${job.company}-${job.role}-${job.team ?? job.dates}`} className="grid grid-cols-[3.5rem_minmax(0,1fr)] gap-x-5 gap-y-3 lg:grid-cols-[3.5rem_18rem_1px_minmax(20rem,1fr)] lg:items-center lg:gap-6">
+                      <div key={`${job.company}-${job.role}-${job.team ?? job.dates}`} className="grid grid-cols-[3.5rem_minmax(0,1fr)] gap-x-5 gap-y-3 lg:grid-cols-[3.5rem_20rem_1px_minmax(20rem,1fr)] lg:items-center lg:gap-6">
                         <div className="relative flex justify-center">
                           <span className={`relative z-10 mt-2 h-2.5 w-2.5 rounded-full ring-4 ring-[var(--background)] ${accentClasses[job.accent]}`} />
                         </div>

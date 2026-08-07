@@ -47,8 +47,6 @@ export default function Hero() {
                 quality={86}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
-              <div className="absolute left-5 top-5 h-20 w-28 border border-cyan-300/70" />
-              <div className="absolute bottom-8 right-6 h-24 w-32 border border-emerald-300/70" />
             </div>
           </div>
         </div>

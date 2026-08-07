@@ -2,7 +2,6 @@ export const navItems = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
-  { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -13,6 +12,22 @@ export const socialLinks = [
 ];
 
 export const experiences = [
+  {
+    company: "Aurora",
+    role: "Software Engineer",
+    team: "Vehicle Platforms",
+    dates: "August 2026 → Present",
+    accent: "cyan",
+    logo: {
+      src: "/logos/aurora.svg",
+      width: 90,
+      height: 98,
+      className: "h-7 w-7",
+      containerClassName: "h-12 w-12",
+    },
+    summary:
+      "Building and validating the hardware-software interface for autonomous trucks.",
+  },
   {
     company: "Google",
     role: "Student Researcher",
@@ -31,7 +46,7 @@ export const experiences = [
   },
   {
     company: "ServiceNow",
-    role: "SWE",
+    role: "SWE Intern",
     team: "AI Search",
     dates: "May → September 2024",
     accent: "emerald",
@@ -47,7 +62,7 @@ export const experiences = [
   },
   {
     company: "ServiceNow",
-    role: "SWE",
+    role: "SWE Intern",
     team: "Developer Productivity",
     dates: "May 2022 → September 2023",
     accent: "violet",
@@ -65,40 +80,33 @@ export const experiences = [
 
 export const projects = [
   {
-    title: "POINTER",
-    kicker: "Featured",
+    title: "POINTER: A Real-Time Framework for Dynamic, Object-Centered Augmented Reality",
     summary:
-      "A Real-Time Framework for Dynamic, Object-Centered Augmented Reality",
-    areas: ["Object-Centered AR", "6DoF Pose", "Vision-Language Models"],
+      "Object-centered AR framework that turns everyday objects into persistent digital canvases and tangible controllers. iOS-to-cloud pipeline with 720p + 30 FPS end-to-end flow, composed of WebRTC streaming, semantic extraction, open-vocabulary segmentation, and model-free tracking.",
     visual: "pointer",
-    featured: true,
   },
   {
     title: "Temporally-Aware Scene Simplification for Bionic Vision",
     summary:
-      "Deep learning pipeline for temporally consistent egocentric indoor scene simplification for retinal prostheses.",
-    areas: ["Bionic Vision", "Scene Simplification", "Temporal Consistency"],
+      "Prosthetic-vision perception pipeline that preserves hands and task-relevant objects while suppressing background clutter in egocentric daily living. Benchmarked with depth, saliency, segmentation, and hand-prior variants and trained with supervised mask quality and unsupervised temporal stability.",
     visual: "bionic",
   },
   {
     title: "Semantic 3D Reconstruction from Multi-Robot Systems",
     summary:
-      "Graph-based multi-robot perception framework for depth prediction and semantic segmentation.",
-    areas: ["3D Reconstruction", "Multi-Robot Perception", "Semantic Segmentation"],
+      "Graph-based multi-robot framework for depth prediction and semantic segmentation. Tested with 16 drones and 22K AirSim RGBD images + noise, fusing features across drones and reducing training time by 19% per epoch.",
     visual: "robots",
   },
   {
     title: "AheadOfItsTime: AOT vs JIT Compilation",
     summary:
-      "Benchmark study comparing ahead-of-time and just-in-time compilation strategies across deep learning runtimes.",
-    areas: ["Deep Learning Systems", "AOT Compilation", "JIT Compilation"],
+      "Benchmark study comparing ahead-of-time and just-in-time compilation across deep-learning runtimes. Performance swings from 2× faster to 50× slower: we derive an architecture and batch aware deployment strategy.",
     visual: "aot",
   },
   {
     title: "Mitigating Reward Hacking",
     summary:
-      "Examining reward design and mitigation strategies for unintended optimization behavior in reinforcement learning.",
-    areas: ["Reinforcement Learning", "Reward Design", "AI Safety"],
+      "Reinforcement-learning study that induced reward hacking through intentional reward misspecification, then used frame-sequence VLM judges to detect and regularize exploitative policies. Detected 100% of hacky MuJoCo trajectories while exposing convergence limits.",
     visual: "reward",
   },
 ];
@@ -119,26 +127,5 @@ export const skills = [
   {
     title: "Infrastructure / Tools",
     items: ["Docker", "GCP", "Git", "DVC", "Maven", "Jenkins CI/CD"],
-  },
-];
-
-export const education = [
-  {
-    degree: "MS, Computer Science",
-    school: "UC Santa Barbara",
-    dates: "December 2024 → December 2025",
-    details: ["4.0 GPA", "Computer Vision", "Deep Learning"],
-  },
-  {
-    degree: "BS, Computer Science",
-    school: "UC Santa Barbara",
-    dates: "September 2021 → December 2024",
-    details: ["4.0 GPA", "Valedictorian, UCSB Class of 2025"],
-  },
-  {
-    degree: "BS, Applied Mathematics",
-    school: "UC Santa Barbara",
-    dates: "September 2021 → December 2024",
-    details: ["4.0 GPA", "Valedictorian, UCSB Class of 2025"],
   },
 ];

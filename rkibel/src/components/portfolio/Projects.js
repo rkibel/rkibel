@@ -18,13 +18,6 @@ export default function Projects() {
         ) : null}
         <h3 className={project.featured ? "mt-2 text-xl font-semibold tracking-tight text-white sm:text-2xl" : "text-xl font-semibold tracking-tight text-white sm:text-2xl"}>{project.title}</h3>
         <p className="mt-2 text-sm leading-6 text-slate-300">{project.summary}</p>
-        <div className="mt-4 flex flex-wrap gap-1.5">
-          {project.areas.map((area) => (
-            <span key={area} className="rounded-full border border-cyan-300/20 bg-cyan-300/10 px-2.5 py-1 font-mono text-[0.68rem] text-cyan-100">
-              {area}
-            </span>
-          ))}
-        </div>
       </div>
     </div>
   );
