@@ -80,40 +80,33 @@ export const experiences = [
 
 export const projects = [
   {
-    title: "POINTER",
-    kicker: "Featured",
+    title: "POINTER: A Real-Time Framework for Dynamic, Object-Centered Augmented Reality",
     summary:
-      "A Real-Time Framework for Dynamic, Object-Centered Augmented Reality",
-    areas: ["Object-Centered AR", "6DoF Pose", "Vision-Language Models"],
+      "Object-centered AR framework that turns everyday objects into persistent digital canvases and tangible controllers. iOS-to-cloud pipeline with 720p + 30 FPS end-to-end flow, composed of WebRTC streaming, semantic extraction, open-vocabulary segmentation, and model-free tracking.",
     visual: "pointer",
-    featured: true,
   },
   {
     title: "Temporally-Aware Scene Simplification for Bionic Vision",
     summary:
-      "Deep learning pipeline for temporally consistent egocentric indoor scene simplification for retinal prostheses.",
-    areas: ["Bionic Vision", "Scene Simplification", "Temporal Consistency"],
+      "Prosthetic-vision perception pipeline that preserves hands and task-relevant objects while suppressing background clutter in egocentric daily living. Benchmarked with depth, saliency, segmentation, and hand-prior variants and trained with supervised mask quality and unsupervised temporal stability.",
     visual: "bionic",
   },
   {
     title: "Semantic 3D Reconstruction from Multi-Robot Systems",
     summary:
-      "Graph-based multi-robot perception framework for depth prediction and semantic segmentation.",
-    areas: ["3D Reconstruction", "Multi-Robot Perception", "Semantic Segmentation"],
+      "Graph-based multi-robot framework for depth prediction and semantic segmentation. Tested with 16 drones and 22K AirSim RGBD images + noise, fusing features across drones and reducing training time by 19% per epoch.",
     visual: "robots",
   },
   {
     title: "AheadOfItsTime: AOT vs JIT Compilation",
     summary:
-      "Benchmark study comparing ahead-of-time and just-in-time compilation strategies across deep learning runtimes.",
-    areas: ["Deep Learning Systems", "AOT Compilation", "JIT Compilation"],
+      "Benchmark study comparing ahead-of-time and just-in-time compilation across deep-learning runtimes. Performance swings from 2× faster to 50× slower: we derive an architecture and batch aware deployment strategy.",
     visual: "aot",
   },
   {
     title: "Mitigating Reward Hacking",
     summary:
-      "Examining reward design and mitigation strategies for unintended optimization behavior in reinforcement learning.",
-    areas: ["Reinforcement Learning", "Reward Design", "AI Safety"],
+      "Reinforcement-learning study that induced reward hacking through intentional reward misspecification, then used frame-sequence VLM judges to detect and regularize exploitative policies. Detected 100% of hacky MuJoCo trajectories while exposing convergence limits.",
     visual: "reward",
   },
 ];
