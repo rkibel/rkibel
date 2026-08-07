@@ -2,7 +2,6 @@ export const navItems = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
-  { label: "Education", href: "#education" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -13,6 +12,22 @@ export const socialLinks = [
 ];
 
 export const experiences = [
+  {
+    company: "Aurora",
+    role: "Software Engineer",
+    team: "Vehicle Platforms",
+    dates: "August 2026 → Present",
+    accent: "cyan",
+    logo: {
+      src: "/logos/aurora.svg",
+      width: 90,
+      height: 98,
+      className: "h-7 w-7",
+      containerClassName: "h-12 w-12",
+    },
+    summary:
+      "Building and validating the hardware-software interface for autonomous trucks.",
+  },
   {
     company: "Google",
     role: "Student Researcher",
@@ -31,7 +46,7 @@ export const experiences = [
   },
   {
     company: "ServiceNow",
-    role: "SWE",
+    role: "SWE Intern",
     team: "AI Search",
     dates: "May → September 2024",
     accent: "emerald",
@@ -47,7 +62,7 @@ export const experiences = [
   },
   {
     company: "ServiceNow",
-    role: "SWE",
+    role: "SWE Intern",
     team: "Developer Productivity",
     dates: "May 2022 → September 2023",
     accent: "violet",
@@ -119,26 +134,5 @@ export const skills = [
   {
     title: "Infrastructure / Tools",
     items: ["Docker", "GCP", "Git", "DVC", "Maven", "Jenkins CI/CD"],
-  },
-];
-
-export const education = [
-  {
-    degree: "MS, Computer Science",
-    school: "UC Santa Barbara",
-    dates: "December 2024 → December 2025",
-    details: ["4.0 GPA", "Computer Vision", "Deep Learning"],
-  },
-  {
-    degree: "BS, Computer Science",
-    school: "UC Santa Barbara",
-    dates: "September 2021 → December 2024",
-    details: ["4.0 GPA", "Valedictorian, UCSB Class of 2025"],
-  },
-  {
-    degree: "BS, Applied Mathematics",
-    school: "UC Santa Barbara",
-    dates: "September 2021 → December 2024",
-    details: ["4.0 GPA", "Valedictorian, UCSB Class of 2025"],
   },
 ];

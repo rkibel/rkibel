@@ -1,5 +1,4 @@
 import ContactFooter from "@/components/portfolio/ContactFooter";
-import Education from "@/components/portfolio/Education";
 import Experience from "@/components/portfolio/Experience";
 import Hero from "@/components/portfolio/Hero";
 import NavBar from "@/components/portfolio/NavBar";
@@ -14,7 +13,6 @@ export default function Home() {
       <Experience />
       <Projects />
       <Skills />
-      <Education />
       <ContactFooter />
     </main>
   );
