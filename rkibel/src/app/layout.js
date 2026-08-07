@@ -12,10 +12,14 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://ronkibel.com"),
   title: "Ron Kibel",
   description: "Portfolio for Ron Kibel.",
+  alternates: {
+    canonical: "/",
+  },
   icons: {
-    icon: '/logo.png',
+    icon: "/logo.png",
   },
 };
 
