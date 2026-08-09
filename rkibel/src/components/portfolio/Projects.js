@@ -1,6 +1,8 @@
 import { projects } from "./data";
 import ProjectVisual from "./ProjectVisual";
+import ScrollReveal from "./ScrollReveal";
 import SectionHeader from "./SectionHeader";
+import TechConstellation from "./TechConstellation";
 
 export default function Projects() {
   const cardClassName = (project) => `group rounded-2xl border p-4 transition duration-300 sm:p-5 ${
@@ -18,20 +20,29 @@ export default function Projects() {
         ) : null}
         <h3 className={project.featured ? "mt-2 text-xl font-semibold tracking-tight text-white sm:text-2xl" : "text-xl font-semibold tracking-tight text-white sm:text-2xl"}>{project.title}</h3>
         <p className="mt-2 text-sm leading-6 text-slate-300">{project.summary}</p>
+        <div className="mt-auto pt-5">
+          <TechConstellation items={project.technologies} />
+        </div>
       </div>
     </div>
   );
 
   return (
     <section id="projects" className="relative px-4 py-12 sm:px-6 lg:px-8">
-      <div className="absolute inset-x-0 top-12 h-px bg-gradient-to-r from-transparent via-cyan-300/30 to-transparent" />
       <div className="mx-auto max-w-7xl">
-        <SectionHeader eyebrow="Projects" title="Projects" />
+        <ScrollReveal>
+          <SectionHeader title="My Projects" icon="projects" />
+        </ScrollReveal>
         <div className="grid gap-4 lg:grid-cols-2">
-          {projects.map((project) => (
-            <article key={project.title} className={cardClassName(project)}>
+          {projects.map((project, index) => (
+            <ScrollReveal
+              as="article"
+              key={project.title}
+              className={cardClassName(project)}
+              delay={(index % 2) * 70}
+            >
               {renderProjectContent(project)}
-            </article>
+            </ScrollReveal>
           ))}
         </div>
       </div>
