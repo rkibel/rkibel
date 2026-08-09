@@ -1,6 +1,6 @@
 # Ron Kibel Portfolio App
 
-Next.js portfolio site for Ron Kibel, focused on Computer Vision, Spatial Computing, and AI engineering.
+Next.js portfolio site for Ron Kibel, focused on computer vision, spatial computing, and AI engineering.
 
 ## Overview
 
@@ -10,15 +10,17 @@ This app is designed as a polished technical portfolio for recruiters and engine
 - Google Beam camera and graphics systems work
 - ServiceNow AI Search multimodal retrieval work
 - Spatial AI and Computer Vision projects including POINTER
-- UCSB MS/BS education, valedictorian recognition, and technical skills
+- Interactive technology constellations connecting work and projects to their stacks
+- An optional on-device wave gesture that opens the contact form
 
 ## Tech Stack
 
-- Next.js 15 App Router
-- React 19
+- Next.js 16 App Router
+- React 19.2
 - Tailwind CSS
 - `next/font` with Geist and Geist Mono
-- `react-hook-form`, Axios, and Nodemailer for the contact form
+- MediaPipe Tasks Vision for local gesture recognition
+- `react-hook-form` and Nodemailer for the contact form
 
 ## Structure
 
@@ -30,17 +32,19 @@ src/app/
   api/send-email/route.js Contact form API route
 
 src/components/
-  ContactForm.js
-  EmailPopup.js
+  ContactModal.js
+  FloatingMessageButton.js
+  WaveHello.js
   portfolio/
     Hero.js
     HeroVisualBackground.js
-    About.js
     Experience.js
     Projects.js
+    ProjectImageCarousel.js
     ProjectVisual.js
-    Skills.js
-    Education.js
+    ScrollReveal.js
+    TechConstellation.js
+    TechFocusProvider.js
     ContactFooter.js
     data.js
 ```
@@ -51,10 +55,23 @@ Portfolio content is centralized in `src/components/portfolio/data.js`. Static a
 
 - `profile.jpg`
 - `logo.png`
+- company marks under `public/logos/`
+
+## Local Development
+
+Node.js 20.9 or newer is required by Next.js 16.
+
+```bash
+npm install
+npm run dev
+```
+
+The contact API expects `EMAIL` and `PASSWORD` environment variables. Keep them in an ignored `.env.local` file or configure them in the deployment environment.
 
 ## Quality Notes
 
 - Layouts use responsive grids and flexible wrapping for mobile, tablet, laptop, and wide displays.
 - Motion is disabled or minimized when `prefers-reduced-motion` is enabled.
-- Interactive project details use native buttons with `aria-expanded`.
+- Camera frames remain on-device and are never displayed or uploaded.
+- The contact API validates and bounds input, rejects cross-origin submissions, and uses a honeypot field.
 - External links include appropriate target and rel attributes.

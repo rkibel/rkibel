@@ -2,10 +2,7 @@
 
 import Image from "next/image";
 import HeroVisualBackground from "./HeroVisualBackground";
-
-function scrollTo(id) {
-  document.querySelector(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
-}
+import WaveHello from "@/components/WaveHello";
 
 export default function Hero() {
   return (
@@ -22,14 +19,7 @@ export default function Hero() {
           <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-300">
             I build spatial AI systems.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <button onClick={() => scrollTo("#projects")} className="rounded-full bg-cyan-300 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-100">
-              View Projects
-            </button>
-            <button onClick={() => scrollTo("#contact")} className="rounded-full border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:border-emerald-300/60 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300">
-              Contact
-            </button>
-          </div>
+          <WaveHello />
         </div>
 
         <div className="relative mx-auto w-full max-w-md lg:max-w-lg">
@@ -44,13 +34,13 @@ export default function Hero() {
                 className="object-cover object-top saturate-[0.96]"
                 priority
                 unoptimized
-                quality={86}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
             </div>
           </div>
         </div>
       </div>
+
     </section>
   );
 }

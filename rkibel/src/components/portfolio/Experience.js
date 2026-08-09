@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { experiences } from "./data";
+import ScrollReveal from "./ScrollReveal";
 import SectionHeader from "./SectionHeader";
+import TechConstellation from "./TechConstellation";
 
 const accentClasses = {
   cyan: "bg-cyan-300",
@@ -31,12 +33,19 @@ export default function Experience() {
   return (
     <section id="experience" className="relative px-4 py-12 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
-        <SectionHeader eyebrow="Experience" title="Experience" />
+        <ScrollReveal>
+          <SectionHeader title="Where I&apos;ve Worked" icon="building" />
+        </ScrollReveal>
         <div className="relative max-w-6xl">
-          <div className="experience-main-rail absolute left-7 top-12 h-[calc(100%-4.5rem)] w-0.5 -translate-x-1/2" />
-          <div className="divide-y divide-white/10 border-y border-white/10">
+          <div className="experience-main-rail absolute left-7 top-12 z-0 h-[calc(100%-4.5rem)] w-0.5 -translate-x-1/2" />
+          <div className="relative z-10 divide-y divide-white/10 border-y border-white/10">
             {experienceGroups.map((group) => (
-              <article key={group.company} className="relative py-6 transition hover:bg-white/[0.025]">
+              <ScrollReveal
+                as="article"
+                key={group.company}
+                className="relative py-6 transition hover:bg-white/[0.025]"
+                delay={40}
+              >
                 <div className="grid grid-cols-[3.5rem_minmax(0,1fr)] gap-5 lg:grid-cols-[3.5rem_minmax(13rem,0.55fr)_minmax(20rem,1fr)] lg:gap-6">
                   <div className="relative flex justify-center">
                     {group.logo ? (
@@ -63,7 +72,14 @@ export default function Experience() {
                         </div>
                         <div className="experience-description-divider hidden lg:block" aria-hidden="true" />
                         <div className="lg:flex lg:items-center">
-                          <p className="text-sm leading-6 text-slate-300">{group.jobs[0].summary}</p>
+                          <div>
+                            <p className="text-sm leading-6 text-slate-300">{group.jobs[0].summary}</p>
+                            {group.jobs[0].technologies?.length ? (
+                              <div className="mt-3">
+                                <TechConstellation items={group.jobs[0].technologies} />
+                              </div>
+                            ) : null}
+                          </div>
                         </div>
                       </div>
                     ) : null}
@@ -82,13 +98,20 @@ export default function Experience() {
                         </div>
                         <div className="experience-description-divider hidden lg:block" aria-hidden="true" />
                         <div className="col-start-2 lg:col-start-auto lg:flex lg:items-center">
-                          <p className="text-sm leading-6 text-slate-300">{job.summary}</p>
+                          <div>
+                            <p className="text-sm leading-6 text-slate-300">{job.summary}</p>
+                            {job.technologies?.length ? (
+                              <div className="mt-3">
+                                <TechConstellation items={job.technologies} />
+                              </div>
+                            ) : null}
+                          </div>
                         </div>
                       </div>
                     ))}
                   </div>
                 ) : null}
-              </article>
+              </ScrollReveal>
             ))}
           </div>
         </div>
